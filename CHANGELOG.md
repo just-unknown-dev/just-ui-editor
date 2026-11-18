@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1-alpha.1
+
+Requires just_editor_core ^0.2.0 and, in `just_store.json`, just_game_engine_editor ^0.2.0, so it installs beside the editor 0.2.0. Nothing else changes.
+
 ## 0.2.0-alpha.1
 
 Each engine has an interface of its own, the layout is by feature, the names follow the engine's rules, and the screen list is never written over. Requires just_game_engine ^2.0.0, just_inputs ^0.2.0, just_editor_core ^0.1.0 and, for the tests, just_game_engine_editor ^0.1.0. Dart ^3.12.0.

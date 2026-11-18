@@ -30,7 +30,7 @@
   ],
   "requires": {
     "just_game_engine": "^2.0.0",
-    "just_game_engine_editor": "^0.1.0"
+    "just_game_engine_editor": "^0.2.0"
   },
   "runtime": {
     "extensions": [
@@ -50,5 +50,5 @@
     "menus",
     "flutter"
   ],
-  "version": "0.2.0-alpha.1"
+  "version": "0.2.1-alpha.1"
 }
